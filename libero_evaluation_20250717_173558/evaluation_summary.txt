@@ -1,0 +1,21 @@
+LIBERO Evaluation Summary
+=========================
+Date: Fri Jul 18 05:20:39 AM PDT 2025
+Model: openvla
+Checkpoint: openvla/openvla-7b
+Trials per task: 10
+
+Task Suite: libero_spatial
+  Current total success rate: 0.0
+
+Task Suite: libero_object
+  Current total success rate: 0.0
+
+Task Suite: libero_goal
+  Current total success rate: 0.06
+
+Task Suite: libero_10
+  Current total success rate: 0.0
+
+Task Suite: libero_90
+

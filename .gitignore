@@ -151,3 +151,8 @@ data/
 # Rollout videos and wandb logs
 rollouts/
 wandb/
+
+output_dir/
+output_dir_ucsd/
+output_dir2/
+open-x/

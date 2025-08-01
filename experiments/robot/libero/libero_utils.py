@@ -58,8 +58,43 @@ def get_libero_image(obs, resize_size):
     return img
 
 
+def save_rollout_video_organized(rollout_images, task_suite_name, task_id, task_description, episode_idx, success, base_dir="./rollouts"):
+    """
+    Saves an MP4 replay of an episode in an organized folder structure.
+    
+    Args:
+        rollout_images: List of images from the rollout
+        task_suite_name: Name of the task suite (e.g., "libero_spatial")
+        task_id: ID of the task
+        task_description: Description of the task
+        episode_idx: Episode index within the task
+        success: Boolean indicating if episode was successful
+        base_dir: Base directory for saving rollouts
+    """
+    # Create organized directory structure
+    rollout_dir = os.path.join(base_dir, task_suite_name, f"task_{task_id:02d}")
+    os.makedirs(rollout_dir, exist_ok=True)
+    
+    # Process task description for filename
+    processed_task_description = task_description.lower().replace(" ", "_").replace("\n", "_").replace(".", "_")[:50]
+    
+    # Create filename
+    success_str = "success" if success else "failure"
+    mp4_filename = f"episode_{episode_idx:02d}_{success_str}_{processed_task_description}.mp4"
+    mp4_path = os.path.join(rollout_dir, mp4_filename)
+    
+    # Save video
+    video_writer = imageio.get_writer(mp4_path, fps=30)
+    for img in rollout_images:
+        video_writer.append_data(img)
+    video_writer.close()
+    
+    print(f"Saved rollout MP4 at path {mp4_path}")
+    return mp4_path
+
+
 def save_rollout_video(rollout_images, idx, success, task_description, log_file=None):
-    """Saves an MP4 replay of an episode."""
+    """Original function - kept for backwards compatibility."""
     rollout_dir = f"./rollouts/{DATE}"
     os.makedirs(rollout_dir, exist_ok=True)
     processed_task_description = task_description.lower().replace(" ", "_").replace("\n", "_").replace(".", "_")[:50]
@@ -72,6 +107,26 @@ def save_rollout_video(rollout_images, idx, success, task_description, log_file=
     if log_file is not None:
         log_file.write(f"Saved rollout MP4 at path {mp4_path}\n")
     return mp4_path
+
+
+def save_task_summary(task_suite_name, task_id, task_description, episodes, successes, base_dir="./rollouts"):
+    """
+    Saves a summary file for each task.
+    """
+    task_dir = os.path.join(base_dir, task_suite_name, f"task_{task_id:02d}")
+    os.makedirs(task_dir, exist_ok=True)
+    
+    summary_file = os.path.join(task_dir, "task_summary.txt")
+    with open(summary_file, "w") as f:
+        f.write(f"Task Suite: {task_suite_name}\n")
+        f.write(f"Task ID: {task_id}\n")
+        f.write(f"Task Description: {task_description}\n")
+        f.write(f"Total Episodes: {episodes}\n")
+        f.write(f"Successful Episodes: {successes}\n")
+        f.write(f"Success Rate: {float(successes) / float(episodes):.3f}\n")
+        f.write(f"Timestamp: {DATE_TIME}\n")
+    
+    return summary_file
 
 
 def quat2axisangle(quat):

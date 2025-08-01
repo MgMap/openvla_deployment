@@ -1,0 +1,17 @@
+LIBERO Evaluation Summary
+=========================
+Date: Thu Jul 17 05:34:36 PM PDT 2025
+Model: openvla
+Checkpoint: openvla/openvla-7b
+Trials per task: 10
+
+Task Suite: libero_spatial
+
+Task Suite: libero_object
+
+Task Suite: libero_goal
+
+Task Suite: libero_10
+
+Task Suite: libero_90
+

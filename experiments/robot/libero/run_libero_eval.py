@@ -19,15 +19,19 @@ Usage:
 
 import os
 import sys
+sys.path.append('/home/mpaing/Min_Project/openvla/LIBERO')
+sys.path.insert(0, '/home/mpaing/Min_Project/openvla/experiments/robot/libero')
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Optional, Union
+import torch
 
 import draccus
 import numpy as np
 import tqdm
 from libero.libero import benchmark
-
+import experiments.robot.libero.libero_utils
+print("this is the file:"+ experiments.robot.libero.libero_utils.__file__)
 import wandb
 
 # Append current directory so that interpreter can find experiments.robot
@@ -38,6 +42,7 @@ from experiments.robot.libero.libero_utils import (
     get_libero_image,
     quat2axisangle,
     save_rollout_video,
+    save_rollout_video_organized,
 )
 from experiments.robot.openvla_utils import get_processor
 from experiments.robot.robot_utils import (
@@ -70,7 +75,7 @@ class GenerateConfig:
     #################################################################################################################
     task_suite_name: str = "libero_spatial"          # Task suite. Options: libero_spatial, libero_object, libero_goal, libero_10, libero_90
     num_steps_wait: int = 10                         # Number of steps to wait for objects to stabilize in sim
-    num_trials_per_task: int = 50                    # Number of rollouts per task
+    num_trials_per_task: int = 10                   # Number of rollouts per task
 
     #################################################################################################################
     # Utils
@@ -100,9 +105,61 @@ def eval_libero(cfg: GenerateConfig) -> None:
     # [OpenVLA] Set action un-normalization key
     cfg.unnorm_key = cfg.task_suite_name
 
+
     # Load model
     model = get_model(cfg)
 
+    
+
+    model.norm_stats["libero_object"] = {
+        "action": {
+            "mean": torch.tensor([
+                0.07096529006958008, 0.13498851656913757, -0.04601382836699486,
+                0.00123520044144243, 0.006998839322477579, -0.015027612447738647,
+                0.46428999304771423
+            ]),
+            "std": torch.tensor([
+                0.2681235373020172, 0.43846824765205383, 0.4474974274635315,
+                0.024446550756692886, 0.049355510622262955, 0.042107198387384415,
+                0.49879148602485657
+            ]),
+            "min": torch.tensor([
+                -0.8839285969734192, -0.9375, -0.9375,
+                -0.15000000596046448, -0.29035714268684387, -0.32892856001853943,
+                0.0
+            ]),
+            "max": torch.tensor([
+                0.9375, 0.8919642567634583, 0.9375,
+                0.17678570747375488, 0.35035714507102966, 0.1810714304447174,
+                1.0
+            ]),
+            "q01": torch.tensor([
+                -0.5383928418159485, -0.8758928775787354, -0.9375,
+                -0.06964285671710968, -0.11678571254014969, -0.15964286029338837,
+                0.0
+            ]),
+            "q99": torch.tensor([
+                0.8464285731315613, 0.84375, 0.9375,
+                0.08142857253551483, 0.14892856776714325, 0.0867857113480568,
+                1.0
+            ]),
+            "mask": [True, True, True, True, True, True, False],
+        },
+        "proprio": {
+            "mean": torch.zeros(7),
+            "std": torch.zeros(7),
+            "min": torch.zeros(7),
+            "max": torch.zeros(7),
+            "q01": torch.zeros(7),
+            "q99": torch.zeros(7),
+        },
+        "num_trajectories": 454,
+        "num_transitions": 66984,
+    }
+    model.norm_stats["libero_goal"] = {"action": {"mean": [0.047210998833179474, 0.02883538231253624, -0.14858464896678925, -0.0025010015815496445, 0.026408150792121887, 0.027379881590604782, 0.6299911737442017], "std": [0.39687979221343994, 0.34734228253364563, 0.4923987090587616, 0.05533261597156525, 0.07844730466604233, 0.10008767247200012, 0.48269951343536377], "max": [0.9375, 0.9375, 0.9375, 0.3557142913341522, 0.375, 0.375, 1.0], "min": [-0.9375, -0.9375, -0.9375, -0.2582142949104309, -0.375, -0.2871428430080414, 0.0], "q01": [-0.8785714507102966, -0.7553571462631226, -0.9375, -0.1510714292526245, -0.1639285683631897, -0.13777500048279764, 0.0], "q99": [0.9375, 0.9107142686843872, 0.9375, 0.20357142388820648, 0.26357144117355347, 0.375, 1.0]}, "proprio": {"mean": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "std": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "max": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "min": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "q01": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "q99": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}, "num_transitions": 52042, "num_trajectories": 428}
+    model.norm_stats["libero_spatial"] = {"action": {"mean": [0.15312433242797852, 0.13707229495048523, -0.15526790916919708, -0.005176452919840813, -0.01120874285697937, -0.02019423246383667, 0.4578818082809448], "std": [0.41272690892219543, 0.34724560379981995, 0.5086914300918579, 0.03726605325937271, 0.07244451344013214, 0.05762442573904991, 0.49828049540519714], "max": [0.9375, 0.9375, 0.9375, 0.1971428543329239, 0.33642858266830444, 0.375, 1.0], "min": [-0.9375, -0.9375, -0.9375, -0.1875, -0.3675000071525574, -0.36000001430511475, 0.0], "q01": [-0.7454732114076613, -0.6616071462631226, -0.9375, -0.1071428582072258, -0.20678570866584778, -0.1842857152223587, 0.0], "q99": [0.9375, 0.8758928775787354, 0.9321428537368774, 0.1039285734295845, 0.17678570747375488, 0.14571428298950195, 1.0]}, "proprio": {"mean": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "std": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "max": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "min": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "q01": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "q99": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}, "num_transitions": 52970, "num_trajectories": 432}
+    model.norm_stats["libero_10"] = {"action": {"mean": [0.01820324920117855, 0.05858374014496803, -0.05592384561896324, 0.004626928828656673, 0.00289608770981431, -0.007673131301999092, 0.5457824468612671], "std": [0.2825464606285095, 0.35904666781425476, 0.3673802614212036, 0.03770702704787254, 0.05429719388484955, 0.08725254982709885, 0.49815231561660767], "max": [0.9375, 0.9375, 0.9375, 0.30000001192092896, 0.29357144236564636, 0.375, 1.0], "min": [-0.9375, -0.9375, -0.9375, -0.23642857372760773, -0.3053571283817291, -0.3675000071525574, 0.0], "q01": [-0.6348214149475098, -0.7741071581840515, -0.7633928656578064, -0.09749999642372131, -0.14819999992847435, -0.2742857038974762, 0.0], "q99": [0.7714285850524902, 0.8464285731315613, 0.9375, 0.13928571343421936, 0.15964286029338837, 0.3246428668498993, 1.0]}, "proprio": {"mean": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "std": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "max": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "min": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "q01": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "q99": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}, "num_transitions": 101469, "num_trajectories": 379}
+    # model.unnorm_key = "libero_spatial"  # Default key for action un-normalization
     # [OpenVLA] Check that the model contains the action un-normalization key
     if cfg.model_family == "openvla":
         # In some cases, the key must be manually modified (e.g. after training on a modified version of the dataset
@@ -110,6 +167,11 @@ def eval_libero(cfg: GenerateConfig) -> None:
         if cfg.unnorm_key not in model.norm_stats and f"{cfg.unnorm_key}_no_noops" in model.norm_stats:
             cfg.unnorm_key = f"{cfg.unnorm_key}_no_noops"
         assert cfg.unnorm_key in model.norm_stats, f"Action un-norm key {cfg.unnorm_key} not found in VLA `norm_stats`!"
+
+        # if not hasattr(model, "norm_stats") or cfg.unnorm_key not in model.norm_stats:
+        #     print(f"[Warning] norm_stats for key '{cfg.unnorm_key}' not found. Skipping denormalization.")
+        #     model.norm_stats = {cfg.unnorm_key: {"mean": [0]*7, "std": [1]*7}}  # Fake identity norm stats
+
 
     # [OpenVLA] Get Hugging Face processor
     processor = None
@@ -171,13 +233,13 @@ def eval_libero(cfg: GenerateConfig) -> None:
             t = 0
             replay_images = []
             if cfg.task_suite_name == "libero_spatial":
-                max_steps = 220  # longest training demo has 193 steps
+                max_steps = 500  # longest training demo has 193 steps
             elif cfg.task_suite_name == "libero_object":
-                max_steps = 280  # longest training demo has 254 steps
+                max_steps = 500  # longest training demo has 254 steps
             elif cfg.task_suite_name == "libero_goal":
-                max_steps = 300  # longest training demo has 270 steps
+                max_steps = 500  # longest training demo has 270 steps
             elif cfg.task_suite_name == "libero_10":
-                max_steps = 520  # longest training demo has 505 steps
+                max_steps = 600  # longest training demo has 505 steps
             elif cfg.task_suite_name == "libero_90":
                 max_steps = 400  # longest training demo has 373 steps
 
@@ -241,8 +303,14 @@ def eval_libero(cfg: GenerateConfig) -> None:
             total_episodes += 1
 
             # Save a replay video of the episode
-            save_rollout_video(
-                replay_images, total_episodes, success=done, task_description=task_description, log_file=log_file
+            save_rollout_video_organized(
+                rollout_images=replay_images,
+                task_suite_name=cfg.task_suite_name,
+                task_id=task_id,
+                task_description=task_description,
+                episode_idx=episode_idx,
+                success=done,
+                base_dir="./rollouts"
             )
 
             # Log current results

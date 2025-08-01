@@ -1,0 +1,721 @@
+Task suite: libero_object
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=1--success=False--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: False
+# episodes completed so far: 1
+# successes: 0 (0.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=2--success=False--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: False
+# episodes completed so far: 2
+# successes: 0 (0.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=3--success=False--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: False
+# episodes completed so far: 3
+# successes: 0 (0.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=4--success=False--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: False
+# episodes completed so far: 4
+# successes: 0 (0.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=5--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+# episodes completed so far: 5
+# successes: 1 (20.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=6--success=False--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: False
+# episodes completed so far: 6
+# successes: 1 (16.7%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=7--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+# episodes completed so far: 7
+# successes: 2 (28.6%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=8--success=False--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: False
+# episodes completed so far: 8
+# successes: 2 (25.0%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=9--success=False--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: False
+# episodes completed so far: 9
+# successes: 2 (22.2%)
+
+Task: pick up the alphabet soup and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=10--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4
+Success: True
+# episodes completed so far: 10
+# successes: 3 (30.0%)
+Current task success rate: 0.3
+Current total success rate: 0.3
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=11--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 11
+# successes: 4 (36.4%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=12--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 12
+# successes: 5 (41.7%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=13--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 13
+# successes: 6 (46.2%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=14--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 14
+# successes: 7 (50.0%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=15--success=False--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: False
+# episodes completed so far: 15
+# successes: 7 (46.7%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=16--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 16
+# successes: 8 (50.0%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=17--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 17
+# successes: 9 (52.9%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=18--success=False--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: False
+# episodes completed so far: 18
+# successes: 9 (50.0%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=19--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 19
+# successes: 10 (52.6%)
+
+Task: pick up the cream cheese and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=20--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 20
+# successes: 11 (55.0%)
+Current task success rate: 0.8
+Current total success rate: 0.55
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=21--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+# episodes completed so far: 21
+# successes: 12 (57.1%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=22--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+# episodes completed so far: 22
+# successes: 13 (59.1%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=23--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+# episodes completed so far: 23
+# successes: 14 (60.9%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=24--success=False--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: False
+# episodes completed so far: 24
+# successes: 14 (58.3%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=25--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+# episodes completed so far: 25
+# successes: 15 (60.0%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=26--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+# episodes completed so far: 26
+# successes: 16 (61.5%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=27--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+# episodes completed so far: 27
+# successes: 17 (63.0%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=28--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+# episodes completed so far: 28
+# successes: 18 (64.3%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=29--success=False--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: False
+# episodes completed so far: 29
+# successes: 18 (62.1%)
+
+Task: pick up the salad dressing and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=30--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4
+Success: True
+# episodes completed so far: 30
+# successes: 19 (63.3%)
+Current task success rate: 0.8
+Current total success rate: 0.6333333333333333
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=31--success=False--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 31
+# successes: 19 (61.3%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=32--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 32
+# successes: 20 (62.5%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=33--success=True--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 33
+# successes: 21 (63.6%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=34--success=False--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 34
+# successes: 21 (61.8%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=35--success=False--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 35
+# successes: 21 (60.0%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=36--success=False--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 36
+# successes: 21 (58.3%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=37--success=False--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 37
+# successes: 21 (56.8%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=38--success=False--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 38
+# successes: 21 (55.3%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=39--success=False--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 39
+# successes: 21 (53.8%)
+
+Task: pick up the bbq sauce and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=40--success=False--task=pick_up_the_bbq_sauce_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 40
+# successes: 21 (52.5%)
+Current task success rate: 0.2
+Current total success rate: 0.525
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=41--success=False--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 41
+# successes: 21 (51.2%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=42--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 42
+# successes: 22 (52.4%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=43--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 43
+# successes: 23 (53.5%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=44--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 44
+# successes: 24 (54.5%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=45--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 45
+# successes: 25 (55.6%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=46--success=False--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 46
+# successes: 25 (54.3%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=47--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 47
+# successes: 26 (55.3%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=48--success=False--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 48
+# successes: 26 (54.2%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=49--success=False--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 49
+# successes: 26 (53.1%)
+
+Task: pick up the ketchup and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=50--success=True--task=pick_up_the_ketchup_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 50
+# successes: 27 (54.0%)
+Current task success rate: 0.6
+Current total success rate: 0.54
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=51--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 51
+# successes: 28 (54.9%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=52--success=False--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: False
+# episodes completed so far: 52
+# successes: 28 (53.8%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=53--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 53
+# successes: 29 (54.7%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=54--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 54
+# successes: 30 (55.6%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=55--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 55
+# successes: 31 (56.4%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=56--success=False--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: False
+# episodes completed so far: 56
+# successes: 31 (55.4%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=57--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 57
+# successes: 32 (56.1%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=58--success=False--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: False
+# episodes completed so far: 58
+# successes: 32 (55.2%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=59--success=False--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: False
+# episodes completed so far: 59
+# successes: 32 (54.2%)
+
+Task: pick up the tomato sauce and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=60--success=True--task=pick_up_the_tomato_sauce_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 60
+# successes: 33 (55.0%)
+Current task success rate: 0.6
+Current total success rate: 0.55
+
+Task: pick up the butter and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=61--success=False--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 61
+# successes: 33 (54.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=62--success=False--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 62
+# successes: 33 (53.2%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=63--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 63
+# successes: 34 (54.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=64--success=False--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 64
+# successes: 34 (53.1%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=65--success=False--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 65
+# successes: 34 (52.3%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=66--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 66
+# successes: 35 (53.0%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=67--success=False--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 67
+# successes: 35 (52.2%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=68--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 68
+# successes: 36 (52.9%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=69--success=True--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 69
+# successes: 37 (53.6%)
+
+Task: pick up the butter and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=70--success=False--task=pick_up_the_butter_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 70
+# successes: 37 (52.9%)
+Current task success rate: 0.4
+Current total success rate: 0.5285714285714286
+
+Task: pick up the milk and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=71--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 71
+# successes: 38 (53.5%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=72--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 72
+# successes: 39 (54.2%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=73--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 73
+# successes: 40 (54.8%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=74--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 74
+# successes: 41 (55.4%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=75--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 75
+# successes: 42 (56.0%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=76--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 76
+# successes: 43 (56.6%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=77--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 77
+# successes: 44 (57.1%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=78--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 78
+# successes: 45 (57.7%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=79--success=False--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: False
+# episodes completed so far: 79
+# successes: 45 (57.0%)
+
+Task: pick up the milk and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=80--success=True--task=pick_up_the_milk_and_place_it_in_the_basket.mp4
+Success: True
+# episodes completed so far: 80
+# successes: 46 (57.5%)
+Current task success rate: 0.9
+Current total success rate: 0.575
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=81--success=False--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: False
+# episodes completed so far: 81
+# successes: 46 (56.8%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=82--success=False--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: False
+# episodes completed so far: 82
+# successes: 46 (56.1%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=83--success=False--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: False
+# episodes completed so far: 83
+# successes: 46 (55.4%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=84--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+# episodes completed so far: 84
+# successes: 47 (56.0%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=85--success=False--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: False
+# episodes completed so far: 85
+# successes: 47 (55.3%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=86--success=False--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: False
+# episodes completed so far: 86
+# successes: 47 (54.7%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=87--success=True--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: True
+# episodes completed so far: 87
+# successes: 48 (55.2%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=88--success=False--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: False
+# episodes completed so far: 88
+# successes: 48 (54.5%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=89--success=False--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: False
+# episodes completed so far: 89
+# successes: 48 (53.9%)
+
+Task: pick up the chocolate pudding and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=90--success=False--task=pick_up_the_chocolate_pudding_and_place_it_in_the_.mp4
+Success: False
+# episodes completed so far: 90
+# successes: 48 (53.3%)
+Current task success rate: 0.2
+Current total success rate: 0.5333333333333333
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=91--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 91
+# successes: 49 (53.8%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=92--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 92
+# successes: 50 (54.3%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=93--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 93
+# successes: 51 (54.8%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=94--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 94
+# successes: 52 (55.3%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=95--success=False--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: False
+# episodes completed so far: 95
+# successes: 52 (54.7%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=96--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 96
+# successes: 53 (55.2%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=97--success=False--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: False
+# episodes completed so far: 97
+# successes: 53 (54.6%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=98--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 98
+# successes: 54 (55.1%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=99--success=True--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: True
+# episodes completed so far: 99
+# successes: 55 (55.6%)
+
+Task: pick up the orange juice and place it in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2025_06_25/2025_06_25-11_56_13--episode=100--success=False--task=pick_up_the_orange_juice_and_place_it_in_the_baske.mp4
+Success: False
+# episodes completed so far: 100
+# successes: 55 (55.0%)
+Current task success rate: 0.7
+Current total success rate: 0.55
